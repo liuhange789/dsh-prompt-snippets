@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt Snippets",
+    "description": "Searchable prompt snippet manager with 10 built-in templates, {{placeholder}} fill, categories, tags and JSON import/export, stored in your workspace."
+  }
+}

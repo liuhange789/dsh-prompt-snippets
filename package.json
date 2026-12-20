@@ -1,0 +1,50 @@
+{
+  "name": "@liuhange/dsh-prompt-snippets",
+  "version": "0.1.0",
+  "description": "Searchable prompt snippet manager: 10 built-in templates, {{placeholder}} fill, categories and tags, JSON import/export, stored in your workspace. No config, no API key.",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "prompt", "snippets", "templates", "placeholder", "写作", "提示词"],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "listing.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuhange789/dsh-prompt-snippets.git"
+  },
+  "homepage": "https://github.com/liuhange789/dsh-prompt-snippets#readme",
+  "bugs": {
+    "url": "https://github.com/liuhange789/dsh-prompt-snippets/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@liuhange/dsh-prompt-snippets",
+  "displayName": { "en": "Prompt Snippets", "zh": "提示词片段管理" },
+  "tagline": {
+    "en": "Reusable prompt templates with {{placeholders}} — search, fill and reuse in one call.",
+    "zh": "可复用提示词模板：搜索、填空、一键复用，内置 10 个常用模板"
+  },
+  "description": {
+    "en": "Searchable prompt snippet manager: 10 built-in templates (summary table, translate, code review, weekly report, meeting notes, JSON extract, polish, proofread, explain, commit message), {{placeholder}} fill, categories and tags, JSON import/export, stored in <workspace>/.dsh/prompt-snippets/snippets.json. No config, no API key.",
+    "zh": "可搜索的提示词片段管理器：内置 10 个常用模板（表格总结、翻译、代码审查、周报、会议纪要、JSON 抽取、润色、校对、通俗解释、提交信息），支持 {{占位符}} 填充、分类标签、JSON 导入导出，数据存在工作区 .dsh/prompt-snippets/snippets.json。零配置、零密钥。"
+  },
+  "tags": ["dsh", "prompt", "snippets", "templates", "writing"],
+  "tools": ["snippets_list", "snippets_save", "snippets_get", "snippets_delete", "snippets_export", "snippets_import"],
+  "commands": ["snippets"],
+  "install": "dsh plugin --profile web add @liuhange/dsh-prompt-snippets",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}
