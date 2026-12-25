@@ -1,15 +1,26 @@
 {
   "name": "@liuhange/dsh-prompt-snippets",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Searchable prompt snippet manager: 10 built-in templates, {{placeholder}} fill, categories and tags, JSON import/export, stored in your workspace. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "prompt", "snippets", "templates", "placeholder", "写作", "提示词"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "prompt",
+    "snippets",
+    "templates",
+    "placeholder",
+    "写作",
+    "提示词"
+  ],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./client": "./lib/client.js"
   },
   "files": [
     "lib",
@@ -23,6 +34,12 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
     }
   },
   "scripts": {
@@ -45,6 +62,6 @@
   },
   "publishConfig": {
     "access": "public",
-    "provenance": true
+    "provenance": false
   }
 }
